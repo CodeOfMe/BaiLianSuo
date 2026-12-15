@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bailiansuo"
+version = "0.1.0"
+description = "百链索：B 站合集 CC 字幕批量下载与归档工具（仅依赖标准库）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "CodeOfMe" }]
+keywords = ["bilibili", "subtitle", "cc", "srt", "download", "archive"]
+classifiers = [
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.urls]
+Homepage = "https://github.com/CodeOfMe/BaiLianSuo"
+Repository = "https://github.com/CodeOfMe/BaiLianSuo"
+Issues = "https://github.com/CodeOfMe/BaiLianSuo/issues"
+
+[project.scripts]
+bailiansuo = "bailiansuo.cli:main"
+
+[tool.setuptools]
+packages = ["bailiansuo"]
